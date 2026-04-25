@@ -1,0 +1,8 @@
+# Xcode
+DerivedData/
+.build/
+
+# User settings
+xcuserdata/
+*.xcuserstate
+
